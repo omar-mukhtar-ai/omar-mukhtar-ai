@@ -33,7 +33,7 @@ I build projects with Python, and I'm interested in artificial intelligence, dat
 ## Connect With Me
 
 - 💼 LinkedIn: [Omar Mukhtar](https://www.linkedin.com/in/omar-mukhtar-023321330/)
-- 📧 Email: [omarmukhtar298@gmail.com](mailto:omarmukhtar298@gmail.com)
+- 📧 Email: [omar.mukhtar.data@gmail.com](mailto:omar.mukhtar.data@gmail.com)
 - 🐙 GitHub: [@omarhamada20](https://github.com/omarhamada20)
 
 ---
