@@ -19,22 +19,22 @@ I build projects with Python, and I'm interested in artificial intelligence, dat
 
 **Languages & Tools:** Python · NumPy · Jupyter Notebook · HTML · Git · GitHub
 
-## Featured Projects
-
+## Featured Project
+|
 | Project | What it does | Tech |
 | --- | --- | --- |
-| [Weather Dashboard & Packing Assistant](https://github.com/omarhamada20/Weather-Dashboard-Packing-Assistant.) | Live city forecasts turned into smart packing checklists | Python |
-| [Weather CLI Application](https://github.com/omarhamada20/Weather-CLI-Application) | Command-line weather app — my CS50 Python final project | Python |
-| [IoT Embedded](https://github.com/omarhamada20/IOT-Embedded-) | Greenhouses and smart irrigation | HTML / IoT |
-| [CS50 Python](https://github.com/omarhamada20/CS50-Python) | My CS50 Introduction to Programming with Python work, weeks 1–9 | Python |
-| [50 NumPy Questions](https://github.com/omarhamada20/50-Numpy-Question-PyNative) | NumPy practice solutions, from beginner to advanced | Jupyter Notebook |
-| [Portfolio / Resume](https://github.com/omarhamada20/omarhamada20.github.io) | My resume website | HTML |
+| [Weather Dashboard & Packing Assistant](https://github.com/omar-mukhtar-ai/Weather-Dashboard-Packing-Assistant.) | Live city forecasts turned into smart packing checklists | Python |
+| [Weather CLI Application](https://github.com/omar-mukhtar-ai/Weather-CLI-Application) | Command-line weather app — my CS50 Python final project | Python |
+| [IoT Embedded](https://github.com/omar-mukhtar-ai/IOT-Embedded-) | Greenhouses and smart irrigation | HTML / IoT |
+| [CS50 Python](https://github.com/omar-mukhtar-ai/CS50-Python) | My CS50 Introduction to Programming with Python work, weeks 1–9 | Python |
+| [50 NumPy Questions](https://github.com/omar-mukhtar-ai/50-Numpy-Question-PyNative) | NumPy practice solutions, from beginner to advanced | Jupyter Notebook |
+| [Portfolio / Resume](https://github.com/omar-mukhtar-ai/omar-mukhtar-ai.github.io) | My resume website | HTML |
 
 ## Connect With Me
 
 - 💼 LinkedIn: [Omar Mukhtar](https://www.linkedin.com/in/omar-mukhtar-023321330/)
 - 📧 Email: [omar.mukhtar.data@gmail.com](mailto:omar.mukhtar.data@gmail.com)
-- 🐙 GitHub: [@omarhamada20](https://github.com/omarhamada20)
+- 🐙 GitHub: [@omar-mukhtar-ai](https://github.com/omar-mukhtar-ai)
 
 ---
 
